@@ -1,0 +1,8 @@
+﻿CountryCode,Country,OfficialCountryName,Iso2Code,Region,IncomeGroup,Latitude,Longitude
+GBR,UK,United Kingdom,GB,Europe & Central Asia,High income,51.5002,-0.126236
+USA,US,United States,US,North America,High income,38.8895,-77.032
+CHN,China,China,CN,East Asia & Pacific,Upper middle income,40.0495,116.286
+IND,India,India,IN,South Asia,Lower middle income,28.6353,77.225
+DEU,Germany,Germany,DE,Europe & Central Asia,High income,52.5235,13.4115
+BRA,Brazil,Brazil,BR,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292
+JPN,Japan,Japan,JP,East Asia & Pacific,High income,35.67,139.77

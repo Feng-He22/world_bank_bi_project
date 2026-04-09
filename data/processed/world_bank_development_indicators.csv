@@ -1,0 +1,946 @@
+﻿CountryCode,Country,OfficialCountryName,Region,IncomeGroup,Latitude,Longitude,Year,IndicatorCode,IndicatorName,IndicatorCategory,Unit,Value,Source
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.26054460931586,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.851437739020326,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.52826034721852,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.71846961308464,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.16017351468152,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.14040560033371,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.20652020635357,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.02322219840339,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.55133095078786,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.25629899760824,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-10.047896637362,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,8.5431118453255,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,5.14970388522993,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.271650048355255,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.1264226705118,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,39778.3220528565,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,42295.9273835322,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,42688.3263728372,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,43606.9837896348,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47746.2421759562,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,45255.3449216209,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,41257.9085545556,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,40916.8115070354,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,43702.9976303165,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,43158.7411267323,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,40812.6794663879,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47691.3768799404,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47057.043229179,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,49944.4702124201,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,53246.3676145108,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.49265472467065,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.8561124468282,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.5732347965453,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.29166666666659,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.45112016293279,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.36804684232536,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.0084173681141,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.55775577557747,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.29283990345938,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.73810460086513,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.989486703772491,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.51837109614213,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,7.92204883147902,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.79396706793963,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.2715729463592,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.4024390243902,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.9512195121951,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.9048780487805,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.0048780487805,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.3048780487805,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.9560975609756,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.1560975609756,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.2560975609756,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.2560975609756,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.3691219512195,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.331756097561,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.6473170731707,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.0112195121951,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.2380975609756,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,SP.POP.TOTL,Population,Population & Health,People,62766365,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,SP.POP.TOTL,Population,Population & Health,People,63258810,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,SP.POP.TOTL,Population,Population & Health,People,63711000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,SP.POP.TOTL,Population,Population & Health,People,64139000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,SP.POP.TOTL,Population,Population & Health,People,64620000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,SP.POP.TOTL,Population,Population & Health,People,65088000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,SP.POP.TOTL,Population,Population & Health,People,65607000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,SP.POP.TOTL,Population,Population & Health,People,65966000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,SP.POP.TOTL,Population,Population & Health,People,66289000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,SP.POP.TOTL,Population,Population & Health,People,66631000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,SP.POP.TOTL,Population,Population & Health,People,66744000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,SP.POP.TOTL,Population,Population & Health,People,66984000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,SP.POP.TOTL,Population,Population & Health,People,67604000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,SP.POP.TOTL,Population,Population & Health,People,68492000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,SP.POP.TOTL,Population,Population & Health,People,69226000,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,0.783888646646516,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,0.781506562236639,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,0.712282568284022,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,0.669537112028056,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,0.747135714780007,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,0.721624002974263,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,0.79421971482011,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,0.545706020084833,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,0.488451313281444,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,0.514596380840432,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,0.169447088341033,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,0.358937930235741,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,0.921336799385098,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,1.30497972307431,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,1.0659564474212,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,3.2,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,4,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,4.2,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,5.2,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,6.6,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,7.7,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,7.7,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.8,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,10.2,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11.4,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,13.6,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,12.2,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,103.46118927002,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,94.1645431518555,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,92.5110778808594,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,125.997467041016,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,128.713027954102,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,125.97688293457,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,125.511840820312,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,119.994140625,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,117.085289001465,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,114.566833496094,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,113.681282043457,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,113.257041931152,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,112.403617858887,World Bank Indicators API
+GBR,UK,United Kingdom,Europe & Central Asia,High income,51.5002,-0.126236,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.69519257744442,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.56440685763506,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.28911338669843,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.11783009790057,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.52381981363968,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.94555045484053,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.81945147788167,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.45762229852507,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.96650506901305,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.58382533412825,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-2.16302914036166,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.05505293244555,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.51237531986017,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.88755600749487,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.79300127716779,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,48642.6100179312,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,50024.868799398,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,51708.4011556577,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,53179.0127634561,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,54973.4207515712,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,56572.9188996063,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,57638.1018367192,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,59635.0984397965,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,62499.8744390068,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,64746.4506778863,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,63515.9491807833,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,70205.050916026,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,76657.2488844403,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,81032.262117545,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,84534.0407841548,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.6400434423899,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.156841568622,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.06933726526067,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.46483265562717,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.62222297740817,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.118627135552451,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.26158320570536,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.13011000365961,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.44258329692817,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.81221007526021,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.23358439630629,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.69785886363742,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,8.00279982052121,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.11633838374488,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.94952520485207,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.5414634146342,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.6414634146341,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.7414634146342,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.7414634146342,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.8414634146341,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.690243902439,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.5390243902439,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.5390243902439,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.6390243902439,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.7878048780488,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,76.9804878048781,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,76.3292682926829,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,77.4341463414634,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.3853658536585,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,SP.POP.TOTL,Population,Population & Health,People,309378227,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,SP.POP.TOTL,Population,Population & Health,People,311839461,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,SP.POP.TOTL,Population,Population & Health,People,314339099,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,SP.POP.TOTL,Population,Population & Health,People,316726282,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,SP.POP.TOTL,Population,Population & Health,People,319257560,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,SP.POP.TOTL,Population,Population & Health,People,321815121,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,SP.POP.TOTL,Population,Population & Health,People,324353340,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,SP.POP.TOTL,Population,Population & Health,People,326608609,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,SP.POP.TOTL,Population,Population & Health,People,328529577,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,SP.POP.TOTL,Population,Population & Health,People,330226227,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,SP.POP.TOTL,Population,Population & Health,People,331577720,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,SP.POP.TOTL,Population,Population & Health,People,332099760,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,SP.POP.TOTL,Population,Population & Health,People,334017321,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,SP.POP.TOTL,Population,Population & Health,People,336806231,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,SP.POP.TOTL,Population,Population & Health,People,340110988,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,0.846129865832117,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,0.79239433316435,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,0.79838290137163,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,0.756560083436754,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,0.796023797809134,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,0.797904713382564,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,0.785625485688815,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,0.692906252591617,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,0.586433075122573,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,0.515108555014533,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,0.408427566758519,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,0.157317408951545,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,0.575744520494521,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,0.83149318773707,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,0.976421684505429,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,7.4,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.4,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.5,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.9,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,9,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.9,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,9.3,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,9.7,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,9.9,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,10.2,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,10.9,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,96.1864929199219,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,96.9245376586914,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,97.6525497436523,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,98.7699279785156,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,98.9523391723633,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,99.2755813598633,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.063430786133,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.509819030762,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.192489624023,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,97.4734878540039,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+USA,US,United States,North America,High income,38.8895,-77.032,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.7,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.9,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.9,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,10.5962719761682,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,9.4613358870736,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.85617427055587,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.77872409446717,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.46190028229434,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.97878002657477,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.77555562837017,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.8912663621211,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.75671800166833,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.06850235053705,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.34018843078414,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,8.57008513166322,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.1341888719577,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,5.41484330099675,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,4.9773565917572,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,4629.24551710077,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,5703.76027973346,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,6405.0574241349,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,7147.03518622344,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,7781.06597484974,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,8175.33285077393,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,8254.86859320357,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,8979.67652709856,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,10085.6638148819,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,10342.9009524335,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,10627.4637989619,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,12887.4357242941,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,12970.6056414327,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,12951.1782397043,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,13303.1481543868,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.17532475269199,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,5.55389892257493,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.61952432645541,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.62105001748115,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.92164162788521,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.43702380935655,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.00000182191943,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.59313600071436,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.07479039965576,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.89923416358227,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.41942189457782,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.981015135544882,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.97357555739051,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.234836828893051,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.218128938439177,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.668,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.889,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,76.2,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,76.452,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,76.714,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,76.975,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,77.214,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,77.235,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,77.709,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,77.94,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.019,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.117,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,78.202,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,77.953,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,SP.POP.TOTL,Population,Population & Health,People,1337705000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,SP.POP.TOTL,Population,Population & Health,People,1345035000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,SP.POP.TOTL,Population,Population & Health,People,1354190000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,SP.POP.TOTL,Population,Population & Health,People,1363240000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,SP.POP.TOTL,Population,Population & Health,People,1371860000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,SP.POP.TOTL,Population,Population & Health,People,1379860000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,SP.POP.TOTL,Population,Population & Health,People,1387790000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,SP.POP.TOTL,Population,Population & Health,People,1396215000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,SP.POP.TOTL,Population,Population & Health,People,1402760000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,SP.POP.TOTL,Population,Population & Health,People,1407745000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,SP.POP.TOTL,Population,Population & Health,People,1411100000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,SP.POP.TOTL,Population,Population & Health,People,1412360000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,SP.POP.TOTL,Population,Population & Health,People,1412175000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,SP.POP.TOTL,Population,Population & Health,People,1410710000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,SP.POP.TOTL,Population,Population & Health,People,1408975000,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,0.482959688678361,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,0.546457594880274,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,0.678345458846803,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,0.666072977690069,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,0.630326389541893,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,0.581456146657648,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,0.573050906069647,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,0.605245013482969,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,0.467672053461959,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,0.354740890170827,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,0.238040870229883,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,0.0892522000412526,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.0130995013525784,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.103794531589067,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.123063407363995,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,12.3,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11.3,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11.5,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11.5,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11.9,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,12.2,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,12.6,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,13.1,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,13.5,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,14.3,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,14.9,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,15.2,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,90.7829173331445,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,92.0329425203903,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,92.2603063015232,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+CHN,China,China,East Asia & Pacific,Upper middle income,40.0495,116.286,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,76.3,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,79.5,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,79.9,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,83.1,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,85.1,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,88,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,89.6,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,91.8,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,95.7,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,95.9,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,96.5,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.6,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.2,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.5,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,8.49758470221235,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,5.24131619937695,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,5.45638755166587,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.38610640094825,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.41022760508854,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.99625378571471,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,8.25630550179086,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.79538341897911,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.45385134497769,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.87143694070356,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-5.77772470686801,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,9.68959249192875,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.60936497768895,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,9.19075493028345,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,6.49476552383821,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1347.51939071367,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1445.46127486037,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1429.32199520032,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1432.84397512195,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1553.88396075118,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1583.99815907985,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1707.50892912243,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1950.10468280866,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1966.25455171679,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,2041.42863698585,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,1907.04251637669,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,2239.61384367482,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,2347.44829434623,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,2530.12031278204,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,2694.73780859961,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,11.9893899204244,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,8.91179336483371,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,9.47899691419801,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,10.0178784746102,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.66565671867899,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.90697344127256,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.94821634062141,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.32817337461298,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.9388264669163,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.72950573539129,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.62343677628535,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,5.13140747176369,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.69903414079852,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,5.64914318907925,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.95303550973656,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,67.162,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,67.623,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,68.076,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,68.499,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,68.932,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,69.326,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,69.709,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,70.068,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,70.415,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,70.746,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,70.156,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,67.282,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,71.698,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,72.003,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,SP.POP.TOTL,Population,Population & Health,People,1243481564,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,SP.POP.TOTL,Population,Population & Health,People,1261224954,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,SP.POP.TOTL,Population,Population & Health,People,1278674502,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,SP.POP.TOTL,Population,Population & Health,People,1295829511,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,SP.POP.TOTL,Population,Population & Health,People,1312277191,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,SP.POP.TOTL,Population,Population & Health,People,1328024498,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,SP.POP.TOTL,Population,Population & Health,People,1343944296,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,SP.POP.TOTL,Population,Population & Health,People,1359657400,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,SP.POP.TOTL,Population,Population & Health,People,1374659064,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,SP.POP.TOTL,Population,Population & Health,People,1389030312,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,SP.POP.TOTL,Population,Population & Health,People,1402617695,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,SP.POP.TOTL,Population,Population & Health,People,1414203896,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,SP.POP.TOTL,Population,Population & Health,People,1425423212,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,SP.POP.TOTL,Population,Population & Health,People,1438069596,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,SP.POP.TOTL,Population,Population & Health,People,1450935791,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,1.45460361883041,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,1.41682761544376,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,1.37405616603306,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,1.33270430507476,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,1.26129027125347,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,1.19285563384335,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,1.19162966402099,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,1.1623961434697,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,1.09729906702925,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,1.04001395098104,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,0.973438646910149,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,0.822648220128724,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,0.790200540609834,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,0.883289539766135,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,0.890706546985984,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,36.2,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,35,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,34.8,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,34.9,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,33.9,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,33.4,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,33,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,32.5,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,32.9,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,33.5,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,36.1,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,34.9,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,64.9475936889648,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,67.1251678466797,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,69.8089599609375,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,69.4771270751953,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,74.8887023925781,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,74.6113662719727,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,75.9372863769531,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,74.6743774414062,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,76.0025787353516,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,75.8716506958008,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,77.9766433254166,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,80.8355715539317,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,81.6558464317379,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,79.3250397483992,World Bank Indicators API
+IND,India,India,South Asia,Lower middle income,28.6353,77.225,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,78.1058073224606,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,4.13463778522758,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.75796884489337,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.463512036709204,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.396995583779145,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.18018602168017,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.66300602334775,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.22222216259371,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.797906720551,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.13569604599849,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.977734697038784,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-4.13191443239947,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.90999994204108,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.8092581243061,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-0.869647578573321,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-0.495851897260366,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,42396.9665976293,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47630.9761883572,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,44718.0159214069,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47206.8353514242,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,48959.5991203133,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,41929.7549110722,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,42948.9381932694,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,45553.9341495339,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,48916.1686612154,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47656.199739747,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,47394.8734504469,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,52349.2459994422,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,50506.5179638543,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,54776.7668235491,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,56103.7323182554,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.1038103778926,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.07517283735874,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.00848884782956,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.50472330251876,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.906794000434246,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.514426137125456,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.491747008445174,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.50949485109628,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.73216879766942,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,1.44565976888253,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.144877925813982,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.06666666666673,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.87257438551097,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,5.94643667725823,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.2564981433876,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,79.9878048780488,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.4365853658537,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.5390243902439,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.490243902439,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.090243902439,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.6414634146341,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.990243902439,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.9926829268293,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.8926829268293,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.2926829268293,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,81.0414634146342,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.790243902439,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.6080487804878,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,80.5414634146342,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,SP.POP.TOTL,Population,Population & Health,People,81776930,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,SP.POP.TOTL,Population,Population & Health,People,80274983,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,SP.POP.TOTL,Population,Population & Health,People,80425823,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,SP.POP.TOTL,Population,Population & Health,People,80645605,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,SP.POP.TOTL,Population,Population & Health,People,80982500,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,SP.POP.TOTL,Population,Population & Health,People,81686611,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,SP.POP.TOTL,Population,Population & Health,People,82348669,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,SP.POP.TOTL,Population,Population & Health,People,82657002,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,SP.POP.TOTL,Population,Population & Health,People,82905782,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,SP.POP.TOTL,Population,Population & Health,People,83092962,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,SP.POP.TOTL,Population,Population & Health,People,83160871,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,SP.POP.TOTL,Population,Population & Health,People,83196078,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,SP.POP.TOTL,Population,Population & Health,People,83177813,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,SP.POP.TOTL,Population,Population & Health,People,83287273,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,SP.POP.TOTL,Population,Population & Health,People,83516593,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.153198446937304,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,-1.8537146287573,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,0.187727800567293,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,0.272900214681538,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,0.416877359168292,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,0.865702643950251,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,0.807218538573871,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,0.373724559895838,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,0.300526701992065,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,0.22551987421288,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,0.0816931586494595,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,0.0423270572552137,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.0219565701848977,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,0.131511079477747,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,0.274957829184881,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,11.6,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,12.5,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,13.6,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,13.6,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,14,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,14.6,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,14.2,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,15.2,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,16,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,17.1,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,18.5,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,17.6,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,104.891357421875,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,105.34651184082,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,104.442237854004,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,103.935333251953,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,103.303871154785,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.192413330078,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.852310180664,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.095642089844,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.837303161621,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.152557373047,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.307800292969,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.203536987305,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.81729888916,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.603057861328,World Bank Indicators API
+DEU,Germany,Germany,Europe & Central Asia,High income,52.5235,13.4115,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,98.6,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.3,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.5,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.6,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.8,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.8,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.5,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,99.8,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,7.52822581812151,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.97442307944702,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.92117598509462,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.0048226702888,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.503955740273241,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-3.54576339347278,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-3.2759169063211,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.32286905390815,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.78366676137003,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.22077782271943,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-3.27675879612903,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,4.7626043797061,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.01669435408112,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.24165532813583,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,3.41931516597739,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,11403.2840038694,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,13396.6263158041,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,12521.7238454434,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,12458.8903396625,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,12274.9941630213,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,8936.1955889444,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,8836.28546025694,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,10080.5078722821,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,9300.66072904004,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,9029.83304401079,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,7074.19407495707,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,7972.53696080695,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,9281.33282136864,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,10377.5897719195,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,10310.5488778166,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,5.03872690108075,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.6364496221309,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,5.40349914036997,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.20431066640101,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,6.32904015516139,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,9.02990102416136,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,8.73914352329393,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.44637335032669,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.66485028376729,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.73297621216894,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.21176803803376,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,8.30165975585673,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,9.28010608956873,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.59356282283204,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,4.36746407652337,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,73.779,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,74.047,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,74.335,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,74.609,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,74.823,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.106,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.081,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.383,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.633,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.809,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,74.506,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,73.038,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,74.872,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,75.848,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,SP.POP.TOTL,Population,Population & Health,People,193701929,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,SP.POP.TOTL,Population,Population & Health,People,195284734,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,SP.POP.TOTL,Population,Population & Health,People,196876111,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,SP.POP.TOTL,Population,Population & Health,People,198478299,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,SP.POP.TOTL,Population,Population & Health,People,200085127,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,SP.POP.TOTL,Population,Population & Health,People,201675532,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,SP.POP.TOTL,Population,Population & Health,People,203218114,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,SP.POP.TOTL,Population,Population & Health,People,204703445,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,SP.POP.TOTL,Population,Population & Health,People,206107261,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,SP.POP.TOTL,Population,Population & Health,People,207455459,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,SP.POP.TOTL,Population,Population & Health,People,208660842,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,SP.POP.TOTL,Population,Population & Health,People,209550294,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,SP.POP.TOTL,Population,Population & Health,People,210306415,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,SP.POP.TOTL,Population,Population & Health,People,211140729,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,SP.POP.TOTL,Population,Population & Health,People,211998573,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,0.84088322514573,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,0.81381388423754,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,0.811598483382088,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,0.810511647523289,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,0.806314177734439,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,0.791721773592796,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,0.761972670496742,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,0.72824666001736,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,0.683439571425594,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,0.651994346081362,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,0.579350709708032,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,0.425360907216456,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,0.360180890872169,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,0.395928695574996,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,0.405467027627251,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,46.8,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,45.2,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,43.5,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,42.3,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,41.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,43.7,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,45.4,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,45.3,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,46.9,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,47.5,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,50,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,46.5,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,94.3209762573242,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,103.917686462402,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.635528564453,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,100.920516967773,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.56950378418,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,103.015960693359,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,105.00707244873,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,103.953277587891,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,104.125999450684,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,106.651893615723,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,106.031188964844,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+BRA,Brazil,Brazil,Latin America & Caribbean ,Upper middle income,-15.7801,-47.9292,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,100,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,EG.ELC.ACCS.ZS,Access to electricity,Education & Energy,% of population,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,4.09791791943181,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.0238095237995424,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.37475099905274,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.00510017681211,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.296205514141889,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.56062669680782,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.753826745789127,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.67533175173359,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.643391023533141,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-0.402169200894946,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,-4.16876457146743,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,2.69657404187188,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.941998775483285,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,1.47503481053384,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,NY.GDP.MKTP.KD.ZG,GDP growth,Economy,Annual %,0.104309021773304,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,44968.1562349739,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,48760.0789494211,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,49145.2804308193,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,40898.6478964744,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,38475.3952461838,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,34960.6393843385,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,39375.4731620781,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,38834.0529341227,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,39751.1330982711,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,40415.9567649547,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,40028.7341726762,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,40094.5599795288,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,34065.6438962526,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,33836.1756271617,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,NY.GDP.PCAP.CD,GDP per capita,Economy,Current US$,32487.0778047567,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,-0.728243207517779,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,-0.27245561610124,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,-0.0440645104432602,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.335037912184741,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.75922671353253,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.795279630579839,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,-0.127258844489754,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.484199796126385,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.989094598021848,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,0.46877615938395,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,-0.024995834027731,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,-0.233352779398264,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.49770278172255,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,3.26813365933163,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,FP.CPI.TOTL.ZG,Inflation rate,Economy,Annual %,2.73853681635241,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,82.8426829268293,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,82.5912195121951,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,83.0960975609756,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,83.3319512195122,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,83.5878048780488,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,83.7939024390244,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,83.9848780487805,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,84.099756097561,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,84.2109756097561,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,84.3563414634146,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,84.56,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,84.4456097560976,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,83.9963414634146,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,84.0412195121951,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,SP.DYN.LE00.IN,Life expectancy,Population & Health,Years,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,SP.POP.TOTL,Population,Population & Health,People,128070000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,SP.POP.TOTL,Population,Population & Health,People,127833000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,SP.POP.TOTL,Population,Population & Health,People,127629000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,SP.POP.TOTL,Population,Population & Health,People,127445000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,SP.POP.TOTL,Population,Population & Health,People,127276000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,SP.POP.TOTL,Population,Population & Health,People,127141000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,SP.POP.TOTL,Population,Population & Health,People,127076000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,SP.POP.TOTL,Population,Population & Health,People,126972000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,SP.POP.TOTL,Population,Population & Health,People,126811000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,SP.POP.TOTL,Population,Population & Health,People,126633000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,SP.POP.TOTL,Population,Population & Health,People,126261000,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,SP.POP.TOTL,Population,Population & Health,People,125681593,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,SP.POP.TOTL,Population,Population & Health,People,125124989,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,SP.POP.TOTL,Population,Population & Health,People,124516650,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,SP.POP.TOTL,Population,Population & Health,People,123975371,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,SP.POP.GROW,Population growth,Population & Health,Annual %,0.0179605415195644,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.185226486410846,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.159710675844347,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.144271883387076,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.132694222147042,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.106124993746747,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.0511374152133631,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.081874296046114,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.126880068088791,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.140464977878172,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.294194617750067,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.459952415807642,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.443851919148528,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.487370782049143,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,SP.POP.GROW,Population growth,Population & Health,Annual %,-0.435651699326323,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,4.7,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,4.8,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,4.7,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,5,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,5.6,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,6.2,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,6.4,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,6.9,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,7.3,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,7.8,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.5,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,8.8,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,EG.FEC.RNEW.ZS,Renewable energy consumption,Education & Energy,% of final energy consumption,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2010,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2011,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2012,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2013,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.781173706055,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2014,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.813980102539,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2015,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.200416564941,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2016,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.167999267578,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2017,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,101.882888793945,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2018,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.425148010254,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2019,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.670066833496,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2020,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.844802856445,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2021,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.155380249023,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2022,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.337966918945,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2023,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,102.344436645508,World Bank Indicators API
+JPN,Japan,Japan,East Asia & Pacific,High income,35.67,139.77,2024,SE.SEC.ENRR,School enrollment,Education & Energy,Secondary gross %,,World Bank Indicators API

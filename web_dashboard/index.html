@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Global Development Dashboard Using World Bank Data</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">World Bank Data</p>
+        <h1>Global Development Dashboard</h1>
+      </div>
+      <section class="filters" aria-label="Dashboard filters">
+        <label>
+          <span>Year</span>
+          <select id="year-filter"></select>
+        </label>
+        <label>
+          <span>Indicator category</span>
+          <select id="category-filter"></select>
+        </label>
+        <div class="country-panel">
+          <span>Countries</span>
+          <div id="country-filter" class="country-options"></div>
+        </div>
+      </section>
+    </header>
+
+    <nav id="page-nav" class="page-nav" aria-label="Dashboard pages">
+      <button type="button" data-page="overview" class="active">Overview</button>
+      <button type="button" data-page="economy">Economy</button>
+      <button type="button" data-page="population">Population &amp; Health</button>
+      <button type="button" data-page="education">Education &amp; Energy</button>
+      <button type="button" data-page="insights">Insights</button>
+    </nav>
+
+    <main id="page-root" class="page-root"></main>
+
+    <script src="dashboard_data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

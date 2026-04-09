@@ -1,0 +1,36 @@
+{
+  "name": "World Bank Development Theme",
+  "dataColors": [
+    "#1f77b4",
+    "#2ca02c",
+    "#ff7f0e",
+    "#d62728",
+    "#17becf",
+    "#7f7f7f",
+    "#bcbd22",
+    "#8c564b"
+  ],
+  "background": "#f7f9fb",
+  "foreground": "#1f2933",
+  "tableAccent": "#1f77b4",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#1f2933" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1f2933" } },
+            "fontSize": 10,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    }
+  }
+}

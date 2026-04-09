@@ -1,0 +1,2 @@
+# The data pipeline uses only Python standard library modules.
+# Python 3.10 or newer is recommended.
