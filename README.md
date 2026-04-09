@@ -69,10 +69,3 @@ python .\src\fetch_world_bank_data.py
 7. Import the theme from `powerbi/world-bank-theme.json`.
 8. Build the pages using `docs/dashboard_build_guide.md`.
 
-## Suggested Dashboard Title
-
-Global Development Dashboard Using World Bank Data
-
-## Notes
-
-The PDF currently in the workspace documents the World Bank Documents & Reports API. This project uses the World Bank Indicators API because the dashboard needs time-series indicator values such as GDP per capita, inflation, population, life expectancy, school enrollment, renewable energy, and access to electricity.
